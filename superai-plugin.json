@@ -1,0 +1,30 @@
+{
+  "id": "superai-30",
+  "slug": "vtracer-svg",
+  "name_en": "SuperAI VectorSVG Studio",
+  "name_zh": "SuperAI 矢量图标坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "vector",
+    "logo",
+    "icons",
+    "design",
+    "矢量图",
+    "图标设计",
+    "Logo转换"
+  ],
+  "summary_en": "Lossless bitmap-to-color-SVG vectorizer for crisp logos, UI icons, and scalable brand assets.",
+  "summary_zh": "位图与 Logo 一键无损转可编辑彩色 SVG 矢量图标的轻量级视觉设计工坊。",
+  "homepage": "https://superai.fan/plugins/vtracer-svg",
+  "repository": "https://github.com/superai-fan/superai-30-vtracer-svg",
+  "zero_trust_verified": true
+}

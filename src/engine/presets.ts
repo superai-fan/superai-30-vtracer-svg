@@ -1,0 +1,68 @@
+import { VectorPreset } from '../types/vector';
+
+export const BUILTIN_PRESETS: VectorPreset[] = [
+  {
+    id: 'flat-logo',
+    name: '扁平 Logo',
+    description: '适合品牌徽标与几何图标，色彩干净、拐角利落',
+    builtin: true,
+    options: {
+      colorMode: 'color',
+      curveMode: 'spline',
+      colorCount: 8,
+      binaryThreshold: 128,
+      filterSpeckle: 10,
+      cornerThreshold: 60,
+      smoothness: 65,
+      ignoreWhiteBackground: true,
+    },
+  },
+  {
+    id: 'line-art',
+    name: '线条插画',
+    description: '适合黑白线稿、手绘插画与高对比轮廓提取',
+    builtin: true,
+    options: {
+      colorMode: 'binary',
+      curveMode: 'spline',
+      colorCount: 2,
+      binaryThreshold: 145,
+      filterSpeckle: 4,
+      cornerThreshold: 50,
+      smoothness: 55,
+      ignoreWhiteBackground: true,
+    },
+  },
+  {
+    id: 'stamp-icon',
+    name: '印章图标',
+    description: '适合单色徽章、印章剪影与硬朗几何边缘',
+    builtin: true,
+    options: {
+      colorMode: 'binary',
+      curveMode: 'polygon',
+      colorCount: 2,
+      binaryThreshold: 128,
+      filterSpeckle: 14,
+      cornerThreshold: 75,
+      smoothness: 30,
+      ignoreWhiteBackground: true,
+    },
+  },
+  {
+    id: 'color-sticker',
+    name: '多色贴纸',
+    description: '保留更丰富的层次色彩与柔和曲线过渡',
+    builtin: true,
+    options: {
+      colorMode: 'color',
+      curveMode: 'spline',
+      colorCount: 14,
+      binaryThreshold: 128,
+      filterSpeckle: 8,
+      cornerThreshold: 55,
+      smoothness: 75,
+      ignoreWhiteBackground: true,
+    },
+  },
+];
